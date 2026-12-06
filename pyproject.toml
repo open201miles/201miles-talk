@@ -25,14 +25,14 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/ellmos-ai/ellmos-talk"
-Repository = "https://github.com/ellmos-ai/ellmos-talk"
-Changelog = "https://github.com/ellmos-ai/ellmos-talk/blob/main/CHANGELOG.md"
-Security = "https://github.com/ellmos-ai/ellmos-talk/blob/main/SECURITY.md"
-Issues = "https://github.com/ellmos-ai/ellmos-talk/issues"
+Homepage = "https://github.com/open201miles/201miles-talk"
+Repository = "https://github.com/open201miles/201miles-talk"
+Changelog = "https://github.com/open201miles/201miles-talk/blob/main/CHANGELOG.md"
+Security = "https://github.com/open201miles/201miles-talk/blob/main/SECURITY.md"
+Issues = "https://github.com/open201miles/201miles-talk/issues"
 
 [project.optional-dependencies]
-voice = ["ellmos-voice-io @ git+https://github.com/ellmos-ai/ellmos-voice-io.git@dcb4b3bfa83bc8a6c3c1bffc6faa0a9d05195029"]
+voice = ["ellmos-voice-io @ git+https://github.com/open201miles/201miles-voice-io.git@dcb4b3bfa83bc8a6c3c1bffc6faa0a9d05195029"]
 dev = ["pytest>=8.0", "ruff>=0.8"]
 
 [project.scripts]

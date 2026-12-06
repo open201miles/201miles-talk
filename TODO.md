@@ -2,7 +2,7 @@
 
 **Audit Date:** 2026-11-18
 **Auditor:** AI Modules Care (`ellmos-ai`)
-**Target Repo:** `ellmos-ai/ellmos-talk`
+**Target Repo:** `open201miles/201miles-talk`
 **Version:** `0.1.0` (`development` / `public`)
 
 ---

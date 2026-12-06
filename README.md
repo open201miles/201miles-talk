@@ -74,7 +74,7 @@ Tests live in `tests/test_talk_engine.py` (run with `pytest`).
 
 ## Relation to ellmos and Open Ocean
 
-`ellmos-talk` is one of the extension modules listed in the [Open Ocean](https://github.com/ellmos-ai/open-ocean) module map. It is meant to be paired with [ellmos-voice-io](https://github.com/ellmos-ai/ellmos-voice-io) for speech input and output; that wiring is not part of this repository yet. Module metadata is in `ellmos-module.v2.json`.
+`ellmos-talk` is one of the extension modules listed in the [Open Ocean](https://github.com/open201miles/201miles-adaptive-installer) module map. It is meant to be paired with [ellmos-voice-io](https://github.com/open201miles/201miles-voice-io) for speech input and output; that wiring is not part of this repository yet. Module metadata is in `ellmos-module.v2.json`.
 
 ## License
 

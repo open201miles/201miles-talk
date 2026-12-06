@@ -74,7 +74,7 @@ Die Tests liegen in `tests/test_talk_engine.py` (Aufruf mit `pytest`).
 
 ## Bezug zu ellmos und Open Ocean
 
-`ellmos-talk` gehört zu den Erweiterungsmodulen in der Modulzuordnung von [Open Ocean](https://github.com/ellmos-ai/open-ocean). Es ist dafür gedacht, mit [ellmos-voice-io](https://github.com/ellmos-ai/ellmos-voice-io) für Spracheingabe und -ausgabe kombiniert zu werden; diese Anbindung ist noch nicht Teil dieses Repositories. Die Modul-Metadaten stehen in `ellmos-module.v2.json`.
+`ellmos-talk` gehört zu den Erweiterungsmodulen in der Modulzuordnung von [Open Ocean](https://github.com/open201miles/201miles-adaptive-installer). Es ist dafür gedacht, mit [ellmos-voice-io](https://github.com/open201miles/201miles-voice-io) für Spracheingabe und -ausgabe kombiniert zu werden; diese Anbindung ist noch nicht Teil dieses Repositories. Die Modul-Metadaten stehen in `ellmos-module.v2.json`.
 
 ## Lizenz
 

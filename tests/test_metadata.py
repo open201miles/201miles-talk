@@ -45,7 +45,7 @@ def test_v2_manifest_conforms_to_catalog_schema() -> None:
     assert manifest["source_of_truth"] == {
         "type": "git-repository",
         "path": ".",
-        "repository": "https://github.com/ellmos-ai/ellmos-talk",
+        "repository": "https://github.com/open201miles/201miles-talk",
     }
     assert manifest["entrypoints"] == {
         "python": "ellmos_talk.engine",
@@ -92,7 +92,7 @@ def test_gitignore_and_release_governance_docs() -> None:
     assert "**READY**" in todo_text
 
     security_text = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
-    assert "https://github.com/ellmos-ai/ellmos-talk/security/advisories/new" in security_text
+    assert "https://github.com/open201miles/201miles-talk/security/advisories/new" in security_text
     assert "48 hours" in security_text and "48 Stunden" in security_text
     assert "5 business days" in security_text and "5 Werktagen" in security_text
     assert "30 calendar days" in security_text and "30 Kalendertagen" in security_text
