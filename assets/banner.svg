@@ -57,7 +57,7 @@
 
   <!-- Left Domain Graphic Motif (x=40..310, y=30..270) -->
   
-    <!-- Ellmos Talk: Dual-Loop Speech & Voice Reflex Companion -->
+    <!-- 201miles-talk: Dual-Loop Speech & Voice Reflex Companion -->
     <g transform="translate(45, 35)">
       <!-- Outer Loop: Deep Cortex Loop -->
       <circle cx="130" cy="110" r="92" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.4"/>
@@ -103,12 +103,12 @@
   <g transform="translate(360, 0)">
     <!-- Top Category Badge -->
     <g transform="translate(0, 48)">
-      <rect width="280.0" height="24" rx="5" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-width="1"/>
-      <text x="12" y="16" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#fbbf24">ELLMOS-AI // VOICE // DIALOG ENGINE</text>
+      <rect width="265.6" height="24" rx="5" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-width="1"/>
+      <text x="12" y="16" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#fbbf24">MILE201 // VOICE // DIALOG ENGINE</text>
     </g>
 
     <!-- Repository Title -->
-    <text x="0" y="122" class="font-sans" font-size="44" font-weight="800" letter-spacing="-1" fill="url(#title-grad)">ellmos-talk</text>
+    <text x="0" y="122" class="font-sans" font-size="44" font-weight="800" letter-spacing="-1" fill="url(#title-grad)">201miles-talk</text>
 
     <!-- English Subtitle / Tagline -->
     <text x="0" y="158" class="font-sans" font-size="17" font-weight="500" fill="#94a3b8">Dual-Loop Live Speech, Reflex Turn-Taking &amp; Voice Companion</text>
@@ -135,8 +135,8 @@
         
 
         <g transform="translate(616, 0)">
-          <rect width="143" height="30" rx="15" fill="#0f172a" stroke="#f59e0b" stroke-width="1.2"/>
-          <text x="71.5" y="19" class="font-sans" font-size="12" font-weight="600" fill="#f1f5f9" text-anchor="middle">🌊 Ocean &amp; BACH</text>
+          <rect width="116" height="30" rx="15" fill="#0f172a" stroke="#f59e0b" stroke-width="1.2"/>
+          <text x="58.0" y="19" class="font-sans" font-size="12" font-weight="600" fill="#f1f5f9" text-anchor="middle">🌊 mile201</text>
         </g>
         
     </g>
