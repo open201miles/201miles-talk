@@ -8,6 +8,11 @@
   "status": "development",
   "visibility": "public",
   "description": "Dual-loop live speech and visual companion engine for BACH and Open Ocean: fast reflex turn-taking plus streaming model replies driven by talk_control directives.",
+  "languages": ["de", "en"],
+  "docs": {
+    "readme": "README.md",
+    "doc_de": "README_de.md"
+  },
   "package": "ellmos-talk",
   "entrypoints": {
     "python": "ellmos_talk.engine",
