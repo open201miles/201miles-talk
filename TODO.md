@@ -22,7 +22,7 @@
 - [x] Hardened `.gitignore` with `final_gate_check.py` minimum entries (`*.pyc`, `.env`, `*.db`, `.venv/`, `.idea/`, `.vscode/`, `data/`, `LOCK*.txt`, secret/cache patterns).
 - [x] Synchronized `ellmos-module.v2.json` to full `ellmos.module.v2` schema (`category: "runtime"`, `kind: "runtime"`, `status: "development"`, `visibility: "public"`, `source_of_truth: git-repository`, `provides`, `optional`, `surfaces`, `boundaries`) matching the module catalog.
 - [x] Added PEP 561 marker `src/ellmos_talk/py.typed`, `"Typing :: Typed"` classifier, PEP 639 `license-files = ["LICENSE"]`, `[project.urls]`, and `norecursedirs` in `pyproject.toml`.
-- [x] Created bilingual `SECURITY.md` (EN/DE, GitHub Private Vulnerability Reporting, `48h`/`5d`/`30d` SLAs) and `CHANGELOG.md`.
+- [x] Created bilingual `SECURITY.md` (EN/DE, GitHub Private Vulnerability Reporting, `48h`/`5d`/`30d` targets) and `CHANGELOG.md`.
 - [x] Added metadata/contract and directive/engine/CLI edge-case tests in `tests/test_metadata.py`.
 
 ---
@@ -39,7 +39,7 @@
 | Database Files | :green_circle: | No `.db` or `.sqlite` files tracked |
 | README.md | :green_circle: | Present with dual-loop overview, visual state values, installation, and CLI/Python examples |
 | LICENSE | :green_circle: | MIT (`LICENSE` present and declared via PEP 639 `license-files`) |
-| SECURITY.md | :green_circle: | Bilingual EN/DE policy with GitHub Private Vulnerability Reporting & 48h/5d/30d SLAs |
+| SECURITY.md | :green_circle: | Bilingual EN/DE policy with GitHub Private Vulnerability Reporting & 48h/5d/30d targets |
 | **Overall** | **READY** | Gate check ready (`10 PASS, 0 FAIL, 0 WARN`) |
 
 **Audit Date:** 2026-11-18
