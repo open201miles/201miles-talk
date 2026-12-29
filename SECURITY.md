@@ -1,5 +1,9 @@
 # Security Policy / Sicherheitsrichtlinie
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ---
 
 ## English
@@ -20,7 +24,8 @@
 | `0.1.x` (`0.1.0`) | Yes (`main`) |
 | `< 0.1.0` | No |
 
-### Reporting a Vulnerability & Response SLAs (`INV-SLA-09` / `INV-SLA-10`)
+<a id="reporting-a-vulnerability--response-slas-inv-sla-09--inv-sla-10"></a>
+### Reporting a Vulnerability & Response Targets (`INV-SLA-09` / `INV-SLA-10`)
 
 Please **do not** report unpatched security vulnerabilities through public GitHub issues, pull requests, or discussions.
 
@@ -29,10 +34,10 @@ Report vulnerabilities privately via **GitHub Private Vulnerability Reporting**:
 
 Include affected version, platform, minimal reproduction steps, and impact assessment. Never include live credentials or personal transcripts in reports.
 
-Our binding response and remediation targets (`INV-SLA-09` & `INV-SLA-10`):
+Our response and remediation targets (`INV-SLA-09` & `INV-SLA-10`); they are aims, not guarantees:
 - **Acknowledgement:** within **48 hours**
 - **Initial triage & severity assessment:** within **5 business days**
-- **Remediation SLA (patch or documented mitigation for confirmed vulnerabilities):** within **30 calendar days**
+- **Remediation target (patch or documented mitigation for confirmed vulnerabilities):** within **30 calendar days**
 
 ---
 
@@ -54,14 +59,15 @@ Our binding response and remediation targets (`INV-SLA-09` & `INV-SLA-10`):
 | `0.1.x` (`0.1.0`) | Ja (`main`) |
 | `< 0.1.0` | Nein |
 
-### Sicherheitslücken melden & Reaktionsfristen (`INV-SLA-09` / `INV-SLA-10`)
+<a id="sicherheitslücken-melden--reaktionsfristen-inv-sla-09--inv-sla-10"></a>
+### Sicherheitslücken melden & Reaktionsziele (`INV-SLA-09` / `INV-SLA-10`)
 
 Bitte melden Sie ungepatchte Sicherheitslücken **niemals** über öffentliche GitHub-Issues, Pull-Requests oder Diskussionen.
 
 Nutzen Sie ausschließlich die vertrauliche Meldung über **GitHub Private Vulnerability Reporting**:
 - **Sicherheitsmeldung einreichen:** <https://github.com/open201miles/201miles-talk/security/advisories/new>
 
-Verbindliche Reaktions- und Behebungsziele (`INV-SLA-09` & `INV-SLA-10`):
+Reaktions- und Behebungsziele (`INV-SLA-09` & `INV-SLA-10`); es sind Ziele, keine Zusagen:
 - **Eingangsbestätigung:** innerhalb von **48 Stunden**
 - **Ersteinschätzung & Schweregrad-Triage:** innerhalb von **5 Werktagen**
-- **Behebungszusage (Patch oder dokumentierte Risikominderung für bestätigte Schwachstellen):** innerhalb von **30 Kalendertagen**
+- **Behebungsziel (Patch oder dokumentierte Risikominderung für bestätigte Schwachstellen):** innerhalb von **30 Kalendertagen**
